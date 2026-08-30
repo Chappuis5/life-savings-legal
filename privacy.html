@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy Policy · Life Savings</title>
+    <meta name="description" content="Life Savings privacy policy.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <a class="back" href="index.html">Life Savings</a>
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: 30 August 2026</p>
+      </header>
+
+      <p>Life Savings is a local, personal and non-commercial application. It helps its user track voluntary time and view budget balances. The application is not offered as a public banking service.</p>
+
+      <h2>Banking data processed</h2>
+      <p>When the user chooses to connect a bank, Life Savings processes only:</p>
+      <ul>
+        <li>the selected financial institution;</li>
+        <li>opaque Enable Banking session and account identifiers;</li>
+        <li>account currency, available balance, balance type and synchronization timestamps.</li>
+      </ul>
+      <p>Life Savings requests balance access and explicitly disables transaction access. It never calls Enable Banking transaction or account-details endpoints. Bank account metadata that may be included once in the authorization response is discarded and is not stored. Banking credentials are entered only in the bank or Enable Banking authorization interface and never pass through Life Savings.</p>
+
+      <h2>Storage and sharing</h2>
+      <p>Bank balances and identifiers are stored locally in the Life Savings SQLite database on the user's Mac. The Enable Banking private key is kept outside the source repository and is available only to the local server process. Banking data is not sold, used for advertising or shared with third parties other than the user's bank and Enable Banking as required to provide the connection.</p>
+      <p>Enable Banking processes authorization and banking data under its own privacy terms. The user's bank also processes authentication and consent under its own terms.</p>
+
+      <h2>Retention and deletion</h2>
+      <p>Data remains on the user's Mac until the banking connection is removed or the local application data is deleted. The user can select “Remove” in Life Savings to close the Enable Banking session when possible and delete the corresponding locally stored balances and connection identifiers.</p>
+
+      <h2>Contact and rights</h2>
+      <p>The sole user can inspect and delete the local database at any time. Data protection requests can be sent to the contact email registered for Life Savings in the Enable Banking Control Panel.</p>
+    </main>
+  </body>
+</html>
