@@ -12,10 +12,13 @@
       <header>
         <a class="back" href="index.html">Life Savings</a>
         <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: 30 August 2026</p>
+        <p class="updated">Last updated: 31 August 2026</p>
       </header>
 
-      <p>Life Savings is a local, personal and non-commercial application. It helps its user track voluntary time and view budget balances. The application is not offered as a public banking service.</p>
+      <p>Life Savings is a personal and non-commercial application hosted for the private use of its owner. It helps its user track voluntary time, review device capture submitted with consent and view budget balances. The application is not offered as a public banking service or made available to third parties.</p>
+
+      <h2>Application data processed</h2>
+      <p>Life Savings stores the account email, a salted password hash, profile information, projects, time entries, reading progress, budgets and cash-flow forecasts entered by the user. Its Mac and iPhone capture agents submit only configured application or domain identifiers, timestamps and the user's acceptance decision. Chrome page titles, full URLs, searches and browsing history are not collected.</p>
 
       <h2>Banking data processed</h2>
       <p>When the user chooses to connect a bank, Life Savings processes only:</p>
@@ -27,14 +30,15 @@
       <p>Life Savings requests balance access and explicitly disables transaction access. It never calls Enable Banking transaction or account-details endpoints. Bank account metadata that may be included once in the authorization response is discarded and is not stored. Banking credentials are entered only in the bank or Enable Banking authorization interface and never pass through Life Savings.</p>
 
       <h2>Storage and sharing</h2>
-      <p>Bank balances and identifiers are stored locally in the Life Savings SQLite database on the user's Mac. The Enable Banking private key is kept outside the source repository and is available only to the local server process. Banking data is not sold, used for advertising or shared with third parties other than the user's bank and Enable Banking as required to provide the connection.</p>
+      <p>Application and banking data are stored in a private SQLite database on an access-controlled OVHcloud VPS managed by the owner. Connections to the application use HTTPS. The Enable Banking private key is kept outside the source repository and is readable only by the restricted server process. Operational backups are access-controlled and kept separately from application releases.</p>
+      <p>Data is not sold, used for advertising or shared with third parties other than OVHcloud for hosting, and the user's bank and Enable Banking as required to provide the banking connection.</p>
       <p>Enable Banking processes authorization and banking data under its own privacy terms. The user's bank also processes authentication and consent under its own terms.</p>
 
       <h2>Retention and deletion</h2>
-      <p>Data remains on the user's Mac until the banking connection is removed or the local application data is deleted. The user can select “Remove” in Life Savings to close the Enable Banking session when possible and delete the corresponding locally stored balances and connection identifiers.</p>
+      <p>Application data remains in the private database until the owner deletes it. Rotating operational backups are retained for up to 35 days. The user can select “Remove” in Life Savings to close the Enable Banking session when possible and delete the corresponding stored balances and connection identifiers.</p>
 
       <h2>Contact and rights</h2>
-      <p>The sole user can inspect and delete the local database at any time. Data protection requests can be sent to the contact email registered for Life Savings in the Enable Banking Control Panel.</p>
+      <p>The sole user can inspect, export or delete the private database at any time. Data protection requests can be sent to the contact email registered for Life Savings in the Enable Banking Control Panel.</p>
     </main>
   </body>
 </html>
